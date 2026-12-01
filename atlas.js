@@ -54,7 +54,7 @@ function renderList(){
   const order = LEVELS.map(l => l.k);
   const rows = DATA.filter(match).sort((a,b) => order.indexOf(a.level) - order.indexOf(b.level));
   $('count').textContent = rows.length === DATA.length ? `Showing all ${rows.length}` : `Showing ${rows.length} of ${DATA.length}`;
-  $('list').innerHTML = rows.length ? rows.map(r => `<li class="item" style="--c:${colourOf(r.level)}"><span class="dot"></span><div>
+  $('list').scrollTop = 0; $('list').innerHTML = rows.length ? rows.map(r => `<li class="item" style="--c:${colourOf(r.level)}"><span class="dot"></span><div>
     <h3><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a></h3>
     <p>${esc(r.desc)}</p>
     <div class="meta"><span class="lv">${esc(r.level)}</span>${r.general ? '<span class="gen">General source</span>' : ''}<span>${esc(r.org)}</span><span>${esc(r.types.join(', '))}</span><span>${esc(r.fields.join(', '))}</span><span>For: ${esc(r.audience.join(', ').toLowerCase())}</span></div>

@@ -68,3 +68,11 @@
 @media(max-width:900px){#lab-atlas .main{grid-template-columns:minmax(0,1fr)}#lab-atlas aside{position:static;order:-1}#lab-atlas .dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));column-gap:20px}}
 @media(max-width:700px){#lab-atlas .top{grid-template-columns:minmax(0,1fr);gap:18px}#lab-atlas .line{height:260px}}
 #lab-atlas .updated{font-size:14px;color:var(--mute);margin-top:10px}
+
+/* Scrollable list and deadlines so the suggestion form stays close */
+#lab-atlas .list{max-height:min(72vh,760px);overflow-y:auto;overscroll-behavior:contain;padding-right:10px;scrollbar-width:thin;scrollbar-color:var(--ink) transparent}
+#lab-atlas .dl{max-height:min(56vh,520px);overflow-y:auto;overscroll-behavior:contain;padding-right:8px;scrollbar-width:thin;scrollbar-color:var(--yellow) transparent}
+#lab-atlas .list::-webkit-scrollbar,#lab-atlas .dl::-webkit-scrollbar{width:6px}
+#lab-atlas .list::-webkit-scrollbar-thumb{background:var(--ink);border-radius:6px}
+#lab-atlas .dl::-webkit-scrollbar-thumb{background:var(--yellow);border-radius:6px}
+@media(max-width:900px){#lab-atlas .dl{max-height:300px}#lab-atlas .list{max-height:70vh}}
