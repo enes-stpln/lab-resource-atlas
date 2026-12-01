@@ -1,0 +1,104 @@
+{
+ "checked": "2026-12-01",
+ "total": 183,
+ "broken": [
+  {
+   "url": "https://creativehubs.net",
+   "status": 0,
+   "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
+  },
+  {
+   "url": "https://creativesunite.eu",
+   "status": 0,
+   "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
+  },
+  {
+   "url": "https://fondationcarasso.org/",
+   "status": 0,
+   "error": "RemoteDisconnected('Remote end closed connection without response')"
+  },
+  {
+   "url": "https://inkonst.com/en",
+   "status": 429,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "url": "https://resartis.org",
+   "status": 0,
+   "error": "RemoteDisconnected('Remote end closed connection without response')"
+  },
+  {
+   "url": "https://statensmusikverk.se/",
+   "status": 0,
+   "error": "URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))"
+  },
+  {
+   "url": "https://utveckling.skane.se/kulturutveckling",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://utveckling.skane.se/kulturutveckling/kulturstod/",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://utveckling.skane.se/kulturutveckling/verksamhetsomraden/bildkonst-form-och-design/resurscentrum-och-kollektivverkstader-i-skane/",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://utveckling.skane.se/kulturutveckling/verksamhetsomraden/film-och-digitala-spel/digitala-spel/",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://utveckling.skane.se/kulturutveckling/verksamhetsomraden/kulturella-och-kreativa-branscher/",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://utveckling.skane.se/kulturutveckling/verksamhetsomraden/kulturella-och-kreativa-branscher/cross-innovation-southern-sweden/",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://utveckling.skane.se/kulturutveckling/verksamhetsomraden/villkor-for-konstnarligt-skapande/centrumbildningar/",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://utveckling.skane.se/kulturutveckling/verksamhetsomraden/villkor-for-konstnarligt-skapande/fristader/",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.buas.nl/en/about-us/global-engagement/kreativeu/hart-incubator",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.coe.int/en/web/eurimages",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.kcsyd.se",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.norden.org/en/nordic-council-prizes",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  }
+ ],
+ "redirected": [
+  {
+   "url": "https://subtopia.se/creartive-en-ny-intresseorganisation-for-inkubatorer-inom-konstnarliga-och-kreativa-naringar/",
+   "status": 200,
+   "final": "https://subtopia.se/nyhet/creartive-en-ny-intresseorganisation-for-inkubatorer-inom-konstnarliga-och-kreativa-naringar/"
+  }
+ ],
+ "past_deadlines": []
+}
