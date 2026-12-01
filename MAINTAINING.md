@@ -12,7 +12,7 @@ so changes here go live within minutes without touching Squarespace.
 - `reports/links.md` – written every Monday by the link check workflow.
 
 ## Update routine (every other week)
-1. Read `reports/links.md`. Fix or remove broken links; follow redirects.
+1. Read `reports/links.md`. Status 403, 429 or 0 usually means the site blocks robots, not that the link is dead: open those by hand (web fetch or a browser) before changing anything. Fix or remove links that are really gone (404, 410, parked domains); follow redirects.
 2. Drop past deadlines; add newly announced dates for listed funders.
 3. Check that each resource is still active and culture-oriented.
 4. Add new resources, including suggestions sent to lab@stpln.se.
