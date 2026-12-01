@@ -1,7 +1,6 @@
 /* Lab Resource Atlas – loader. Data lives in data/*.json; edit those, not this file, for content changes. */
 (function () {
-var root = document.getElementById('lab-atlas');
-if (!root || root.dataset.ready) return;
+function init(root) {
 root.dataset.ready = '1';
 var BASE = root.getAttribute('data-src') || 'https://enes-stpln.github.io/lab-resource-atlas/';
 if (!/\/$/.test(BASE)) BASE += '/';
@@ -111,4 +110,17 @@ f.addEventListener('submit', e => {
 var up = document.getElementById('la-updated');
 if (up && META && META.updated) { var x = new Date(META.updated + 'T12:00:00'); up.textContent = 'Links and deadlines last checked ' + x.getDate() + ' ' + x.toLocaleString('en-GB', {month: 'long'}) + ' ' + x.getFullYear() + '.'; }
 }
+}
+function boot() {
+  var root = document.getElementById('lab-atlas');
+  if (root && !root.dataset.ready) init(root);
+  return !!root;
+}
+// Squarespace can insert the block after this script runs (AJAX page loads), so try several times.
+if (!boot()) {
+  document.addEventListener('DOMContentLoaded', boot);
+  var n = 0, t = setInterval(function () { if (boot() || ++n > 40) clearInterval(t); }, 250);
+}
+window.addEventListener('mercury:load', boot);
+window.addEventListener('load', boot);
 })();
