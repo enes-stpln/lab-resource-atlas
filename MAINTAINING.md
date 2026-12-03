@@ -6,7 +6,7 @@ so changes here go live within minutes without touching Squarespace.
 
 ## Files
 - `data/resources.json` – one object per resource: name, level (Malmö, Skåne, Sweden, Nordic, EU, International), org (organisation type), types[], fields[], audience[], when, url, desc, general (true = not culture-specific).
-- `data/deadlines.json` – `{date, label, url}` for the "Closing soon" list.
+- `data/deadlines.json` – `{date, label, url}` for the "Current opportunities" list.
 - `data/meta.json` – `updated` date shown on the page and a short note.
 - `atlas.js`, `atlas.css` – the design. Edit these for design changes.
 - `reports/links.md` – written every Monday by the link check workflow.
