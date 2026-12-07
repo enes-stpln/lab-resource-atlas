@@ -1,6 +1,6 @@
 # Link check 2026-12-07
 
-183 links, 16 broken, 1 redirected, 2 past deadlines.
+183 links, 17 broken, 0 redirected, 0 past deadlines.
 
 ## Broken
 - 0 https://fondationcarasso.org/
@@ -18,11 +18,9 @@
 - 403 https://www.buas.nl/en/about-us/global-engagement/kreativeu/hart-incubator
 - 403 https://www.coe.int/en/web/eurimages
 - 403 https://www.kcsyd.se
+- 0 https://www.kulturradet.se/sok-bidrag/
 - 403 https://www.norden.org/en/nordic-council-prizes
 
 ## Redirected
-- https://www.handelsbanken.se/sv/foretag/placera/kapitalforvaltning/ansokstipendier/ovriga-stipendier -> https://www.handelsbanken.se/sv/foretag/placera/stiftelser-och-filantropi/ansokstipendier
 
 ## Past deadlines
-- 2026-12-02 Iaspis Stockholm residency; visual arts travel grants
-- 2026-12-03 TEH webinar: New European Bauhaus and NEB Local Chapters

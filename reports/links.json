@@ -78,28 +78,16 @@
    "error": "HTTP Error 403: Forbidden"
   },
   {
+   "url": "https://www.kulturradet.se/sok-bidrag/",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
    "url": "https://www.norden.org/en/nordic-council-prizes",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   }
  ],
- "redirected": [
-  {
-   "url": "https://www.handelsbanken.se/sv/foretag/placera/kapitalforvaltning/ansokstipendier/ovriga-stipendier",
-   "status": 200,
-   "final": "https://www.handelsbanken.se/sv/foretag/placera/stiftelser-och-filantropi/ansokstipendier"
-  }
- ],
- "past_deadlines": [
-  {
-   "date": "2026-12-02",
-   "label": "Iaspis Stockholm residency; visual arts travel grants",
-   "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/"
-  },
-  {
-   "date": "2026-12-03",
-   "label": "TEH webinar: New European Bauhaus and NEB Local Chapters",
-   "url": "https://www.teh.net/events/"
-  }
- ]
+ "redirected": [],
+ "past_deadlines": []
 }
