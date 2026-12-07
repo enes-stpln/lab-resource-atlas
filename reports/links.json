@@ -1,17 +1,7 @@
 {
- "checked": "2026-12-01",
+ "checked": "2026-12-07",
  "total": 183,
  "broken": [
-  {
-   "url": "https://creativehubs.net",
-   "status": 0,
-   "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
-  },
-  {
-   "url": "https://creativesunite.eu",
-   "status": 0,
-   "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
-  },
   {
    "url": "https://fondationcarasso.org/",
    "status": 0,
@@ -95,10 +85,21 @@
  ],
  "redirected": [
   {
-   "url": "https://subtopia.se/creartive-en-ny-intresseorganisation-for-inkubatorer-inom-konstnarliga-och-kreativa-naringar/",
+   "url": "https://www.handelsbanken.se/sv/foretag/placera/kapitalforvaltning/ansokstipendier/ovriga-stipendier",
    "status": 200,
-   "final": "https://subtopia.se/nyhet/creartive-en-ny-intresseorganisation-for-inkubatorer-inom-konstnarliga-och-kreativa-naringar/"
+   "final": "https://www.handelsbanken.se/sv/foretag/placera/stiftelser-och-filantropi/ansokstipendier"
   }
  ],
- "past_deadlines": []
+ "past_deadlines": [
+  {
+   "date": "2026-12-02",
+   "label": "Iaspis Stockholm residency; visual arts travel grants",
+   "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/"
+  },
+  {
+   "date": "2026-12-03",
+   "label": "TEH webinar: New European Bauhaus and NEB Local Chapters",
+   "url": "https://www.teh.net/events/"
+  }
+ ]
 }

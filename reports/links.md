@@ -1,10 +1,8 @@
-# Link check 2026-12-01
+# Link check 2026-12-07
 
-183 links, 18 broken, 1 redirected, 0 past deadlines.
+183 links, 16 broken, 1 redirected, 2 past deadlines.
 
 ## Broken
-- 0 https://creativehubs.net
-- 0 https://creativesunite.eu
 - 0 https://fondationcarasso.org/
 - 429 https://inkonst.com/en
 - 0 https://resartis.org
@@ -23,6 +21,8 @@
 - 403 https://www.norden.org/en/nordic-council-prizes
 
 ## Redirected
-- https://subtopia.se/creartive-en-ny-intresseorganisation-for-inkubatorer-inom-konstnarliga-och-kreativa-naringar/ -> https://subtopia.se/nyhet/creartive-en-ny-intresseorganisation-for-inkubatorer-inom-konstnarliga-och-kreativa-naringar/
+- https://www.handelsbanken.se/sv/foretag/placera/kapitalforvaltning/ansokstipendier/ovriga-stipendier -> https://www.handelsbanken.se/sv/foretag/placera/stiftelser-och-filantropi/ansokstipendier
 
 ## Past deadlines
+- 2026-12-02 Iaspis Stockholm residency; visual arts travel grants
+- 2026-12-03 TEH webinar: New European Bauhaus and NEB Local Chapters
