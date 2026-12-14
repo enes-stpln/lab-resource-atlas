@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "total": 183,
  "broken": [
   {
@@ -11,6 +11,86 @@
    "url": "https://inkonst.com/en",
    "status": 429,
    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Kultur-och-natur-till-forskolor-och-skolor/Bli-en-del-av-utbudet-i-Kulturell-allemansratt-under-skoltid.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Informationstraffar-om-kulturstod.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Konstnarliga-resurscentra.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-enskilda-kulturskapare/Ateljestipendier.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-enskilda-kulturskapare/Konststipendier-och-fonder.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-enskilda-kulturskapare/Malmo-stads-kulturstipendier.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-enskilda-kulturskapare/Stipendiet-Kulturkraft.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-enskilda-kulturskapare/Stipendiet-Ung-Kultur-Malmo.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-kulturorganisationer-och-studieforbund/Projektstod-for-kulturprojekt-som-motverkar-rasism-och-diskriminering.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-kulturorganisationer-och-studieforbund/Projektstod-inom-kultur.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-kulturorganisationer-och-studieforbund/Verksamhetsstod-till-kulturorganisationer.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Tips-pa-stipendier-och-ekonomiska-stod-inom-kultur.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Viktiga-datum-for-kulturstod.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/Kulturlots.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/Sa-arbetar-vi-med.../Kultur---projekt-och-satsningar/Malmo-konst/Open-calls---konstnarliga-utlysningar.html",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+   "url": "https://malmo.se/kulturstod",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "url": "https://resartis.org",
@@ -78,6 +158,11 @@
    "error": "HTTP Error 403: Forbidden"
   },
   {
+   "url": "https://www.kulturradet.se/kreativa-europa/",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
    "url": "https://www.kulturradet.se/sok-bidrag/",
    "status": 0,
    "error": "URLError(TimeoutError('timed out'))"
@@ -89,5 +174,11 @@
   }
  ],
  "redirected": [],
- "past_deadlines": []
+ "past_deadlines": [
+  {
+   "date": "2026-12-09",
+   "label": "Konstnärsnämnden working grants, music",
+   "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/"
+  }
+ ]
 }
