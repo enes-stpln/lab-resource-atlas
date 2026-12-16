@@ -1,13 +1,13 @@
 [
  {
-  "date": "2026-12-09",
-  "label": "Konstnärsnämnden working grants, music",
-  "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/"
- },
- {
   "date": "2027-01-04",
   "label": "Trans Europe Halles, membership applications",
   "url": "https://www.teh.net/news/2026-membership-application-call/"
+ },
+ {
+  "date": "2027-01-14",
+  "label": "Creative Europe MEDIA, innovative tools and business models",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/creative-europe-media"
  },
  {
   "date": "2027-01-18",
@@ -45,6 +45,11 @@
   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-kulturorganisationer-och-studieforbund/Projektstod-inom-kultur.html"
  },
  {
+  "date": "2027-02-02",
+  "label": "Creative Europe MEDIA, video games and immersive content",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/creative-europe-media"
+ },
+ {
   "date": "2027-02-03",
   "label": "Konstnärsnämnden travel grants, film and theatre",
   "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/"
@@ -75,6 +80,11 @@
   "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/"
  },
  {
+  "date": "2027-02-10",
+  "label": "Creative Europe MEDIA, TV and online content",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/creative-europe-media"
+ },
+ {
   "date": "2027-02-15",
   "label": "Norden 0–30",
   "url": "https://www.nkk.org/en/apply-for-funding/"
@@ -88,6 +98,16 @@
   "date": "2027-02-22",
   "label": "Nordic funding for residency centres",
   "url": "https://www.nkk.org/en/apply-for-funding/"
+ },
+ {
+  "date": "2027-03-02",
+  "label": "Creative Europe MEDIA, co-development",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/creative-europe-media"
+ },
+ {
+  "date": "2027-03-02",
+  "label": "Creative Europe MEDIA, audience development and film education",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/creative-europe-media"
  },
  {
   "date": "2027-03-04",
@@ -153,5 +173,10 @@
   "date": "2027-09-08",
   "label": "Konstnärsnämnden assistant grants, visual arts",
   "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/"
+ },
+ {
+  "date": "2027-09-15",
+  "label": "Creative Europe MEDIA, TV and online content (2nd round)",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/creative-europe-media"
  }
 ]
