@@ -1,6 +1,6 @@
 # Link check 2026-12-21
 
-197 links, 18 broken, 1 redirected, 0 past deadlines.
+198 links, 18 broken, 0 redirected, 0 past deadlines.
 
 ## Broken
 - 0 https://culture360.asef.org
@@ -19,10 +19,9 @@
 - 403 https://www.buas.nl/en/about-us/global-engagement/kreativeu/hart-incubator
 - 403 https://www.coe.int/en/web/eurimages
 - 403 https://www.kcsyd.se
-- 0 https://www.kulturradet.se/kreativa-europa/
+- 0 https://www.kulturradet.se/sok-bidrag/
 - 403 https://www.norden.org/en/nordic-council-prizes
 
 ## Redirected
-- https://malmo.se/Sa-arbetar-vi-med.../Kultur---projekt-och-satsningar/Malmo-konst/Open-calls---konstnarliga-utlysningar.html -> https://malmo.se/Sa-arbetar-vi-med.../Kultur---projekt-och-satsningar/Malmo-konst/Open-calls---utlysningar-av-uppdrag.html
 
 ## Past deadlines

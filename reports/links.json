@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-21",
- "total": 197,
+ "total": 198,
  "broken": [
   {
    "url": "https://culture360.asef.org",
@@ -83,7 +83,7 @@
    "error": "HTTP Error 403: Forbidden"
   },
   {
-   "url": "https://www.kulturradet.se/kreativa-europa/",
+   "url": "https://www.kulturradet.se/sok-bidrag/",
    "status": 0,
    "error": "URLError(TimeoutError('timed out'))"
   },
@@ -93,12 +93,6 @@
    "error": "HTTP Error 403: Forbidden"
   }
  ],
- "redirected": [
-  {
-   "url": "https://malmo.se/Sa-arbetar-vi-med.../Kultur---projekt-och-satsningar/Malmo-konst/Open-calls---konstnarliga-utlysningar.html",
-   "status": 200,
-   "final": "https://malmo.se/Sa-arbetar-vi-med.../Kultur---projekt-och-satsningar/Malmo-konst/Open-calls---utlysningar-av-uppdrag.html"
-  }
- ],
+ "redirected": [],
  "past_deadlines": []
 }
