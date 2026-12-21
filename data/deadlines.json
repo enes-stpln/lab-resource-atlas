@@ -40,6 +40,11 @@
   "url": "https://iro.teh.net/hackathon-for-bidragsansokningar"
  },
  {
+  "date": "2027-02-01",
+  "label": "Konstnärsnämnden residency in Rome, theatre",
+  "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/ansokningstider/"
+ },
+ {
   "date": "2027-02-02",
   "label": "Malmö project grants, spring round",
   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-kulturorganisationer-och-studieforbund/Projektstod-inom-kultur.html"
@@ -83,6 +88,11 @@
   "date": "2027-02-10",
   "label": "Creative Europe MEDIA, TV and online content",
   "url": "https://digital-strategy.ec.europa.eu/en/policies/creative-europe-media"
+ },
+ {
+  "date": "2027-02-10",
+  "label": "Konstnärsnämnden travel grants, visual arts",
+  "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/ansokningstider/"
  },
  {
   "date": "2027-02-15",
@@ -135,9 +145,24 @@
   "url": "https://malmo.se/For-foretag-och-verksamheter/Stod-till-kulturskapare/Stod-till-enskilda-kulturskapare/Ateljestipendier.html"
  },
  {
+  "date": "2027-04-20",
+  "label": "Konstnärsnämnden working grants, film",
+  "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/ansokningstider/"
+ },
+ {
   "date": "2027-04-22",
   "label": "Creative Europe Creative Innovation Lab",
   "url": "https://www.kulturradet.se/sok-bidrag/"
+ },
+ {
+  "date": "2027-04-22",
+  "label": "Konstnärsnämnden travel grants, dance, circus and music",
+  "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/ansokningstider/"
+ },
+ {
+  "date": "2027-04-22",
+  "label": "Konstnärsnämnden working grants, theatre",
+  "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/ansokningstider/"
  },
  {
   "date": "2027-04-30",
@@ -150,9 +175,19 @@
   "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/"
  },
  {
+  "date": "2027-05-03",
+  "label": "Konstnärsnämnden travel grants, film and theatre",
+  "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/ansokningstider/"
+ },
+ {
   "date": "2027-06-02",
   "label": "TEH103 Conference, Helsinki",
   "url": "https://www.teh.net/events/"
+ },
+ {
+  "date": "2027-06-02",
+  "label": "Konstnärsnämnden travel grants, visual arts (2nd round)",
+  "url": "https://www.konstnarsnamnden.se/stipendier-och-bidrag/ansokningstider/"
  },
  {
   "date": "2027-06-03",
