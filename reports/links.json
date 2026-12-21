@@ -1,7 +1,12 @@
 {
- "checked": "2026-12-16",
- "total": 196,
+ "checked": "2026-12-21",
+ "total": 197,
  "broken": [
+  {
+   "url": "https://culture360.asef.org",
+   "status": 0,
+   "error": "URLError(TimeoutError('timed out'))"
+  },
   {
    "url": "https://fondationcarasso.org/",
    "status": 0,
@@ -83,27 +88,12 @@
    "error": "URLError(TimeoutError('timed out'))"
   },
   {
-   "url": "https://www.kulturradet.se/sok-bidrag/",
-   "status": 0,
-   "error": "URLError(TimeoutError('timed out'))"
-  },
-  {
    "url": "https://www.norden.org/en/nordic-council-prizes",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   }
  ],
  "redirected": [
-  {
-   "url": "https://commission.europa.eu/funding-tenders/find-funding/eu-funding-programmes/citizens-equality-rights-and-values-programme_en",
-   "status": 200,
-   "final": "https://commission.europa.eu/funding-and-tenders/find-funding/eu-funding-programmes/citizens-equality-rights-and-values-programme_en"
-  },
-  {
-   "url": "https://culture.ec.europa.eu/funding/cultureu-funding-guide",
-   "status": 200,
-   "final": "https://culture.ec.europa.eu/funding"
-  },
   {
    "url": "https://malmo.se/Sa-arbetar-vi-med.../Kultur---projekt-och-satsningar/Malmo-konst/Open-calls---konstnarliga-utlysningar.html",
    "status": 200,
