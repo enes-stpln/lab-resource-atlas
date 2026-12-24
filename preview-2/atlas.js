@@ -11,8 +11,6 @@ root.innerHTML = `<div class="wrap">
     <div class="facts num" id="la-facts"></div>
   </div>
   <svg class="wave" viewBox="0 0 1200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M0 7 Q 7.5 0 15 7 T 30 7 T 45 7 T 60 7 T 75 7 T 90 7 T 105 7 T 120 7 T 135 7 T 150 7 T 165 7 T 180 7 T 195 7 T 210 7 T 225 7 T 240 7 T 255 7 T 270 7 T 285 7 T 300 7 T 315 7 T 330 7 T 345 7 T 360 7 T 375 7 T 390 7 T 405 7 T 420 7 T 435 7 T 450 7 T 465 7 T 480 7 T 495 7 T 510 7 T 525 7 T 540 7 T 555 7 T 570 7 T 585 7 T 600 7 T 615 7 T 630 7 T 645 7 T 660 7 T 675 7 T 690 7 T 705 7 T 720 7 T 735 7 T 750 7 T 765 7 T 780 7 T 795 7 T 810 7 T 825 7 T 840 7 T 855 7 T 870 7 T 885 7 T 900 7 T 915 7 T 930 7 T 945 7 T 960 7 T 975 7 T 990 7 T 1005 7 T 1020 7 T 1035 7 T 1050 7 T 1065 7 T 1080 7 T 1095 7 T 1110 7 T 1125 7 T 1140 7 T 1155 7 T 1170 7 T 1185 7 T 1200 7" fill="none" stroke="#fedf36" stroke-width="3"/></svg>
-  <div class="tl-head"><h2>Current opportunities.</h2><p id="la-checked"></p></div>
-  <div class="tl" id="la-tl" aria-label="Upcoming deadlines"></div>
   <div class="tools">
     <input type="search" id="la-q" placeholder="Search, e.g. residency, dans, games" aria-label="Search">
     <button class="fbtn" id="la-fbtn" type="button" aria-expanded="false" aria-controls="la-panel">Filters <span class="n" id="la-fn" hidden></span></button>
@@ -27,10 +25,19 @@ root.innerHTML = `<div class="wrap">
     <div><div class="lab">Type of resource</div><div class="chips" id="la-chips"></div></div>
     <div><button class="chip" id="la-cult" type="button" aria-pressed="false">Culture-specific only</button></div>
   </div>
+  <div class="main">
+    <div class="idx">
   <div class="bar"><span id="la-count"></span><span class="sort" id="la-sort">Sort: <button type="button" data-s="level" aria-pressed="true">Level</button><button type="button" data-s="deadline" aria-pressed="false">Deadline</button><button type="button" data-s="az" aria-pressed="false">A–Z</button></span></div>
   <p style="margin-top:6px"><button class="reset" id="la-reset" type="button" hidden>Clear filters</button></p>
-  <div id="la-index"></div>
-  <button class="showmore" id="la-more" type="button" hidden></button>
+    <div id="la-index"></div>
+    <button class="showmore" id="la-more" type="button" hidden></button></div>
+    <aside class="opps" aria-labelledby="la-opps-h">
+      <h2 id="la-opps-h">Current opportunities.</h2>
+      <p class="sub" id="la-checked">Known deadlines. Always check the funder's own page.</p>
+      <ul class="dl" id="la-dl"></ul>
+      <button class="seeall" id="la-seeall" type="button"></button>
+    </aside>
+  </div>
   <section class="suggest">
     <div><h2>Know something we've missed?</h2><p>Suggest a fund, foundation, incubator, network or space.</p></div>
     <button class="sg-btn" id="la-sg-open" type="button" aria-expanded="false" aria-controls="la-sg">Suggest a resource</button>
@@ -95,15 +102,22 @@ $('aud').innerHTML = '<option value="">Anyone</option>' + AUD.map(f => `<option>
 $('org').innerHTML = '<option value="">Any type</option>' + ORGS.map(o => `<option>${esc(o)}</option>`).join('');
 $('chips').innerHTML = TYPES.map(t => `<button class="chip" type="button" aria-pressed="false" data-t="${esc(t)}">${esc(t)}</button>`).join('');
 $('facts').innerHTML = [[DATA.length,'resources'],[DATA.filter(r => r.types.includes('Funding')).length,'funding routes'],[UPCOMING.length,'deadlines']].map(([n,l]) => `<div><b>${n}</b>${l}</div>`).join('');
-if (META && META.updated) $('checked').textContent = 'Checked ' + fmt(META.updated, {day:'numeric', month:'long', year:'numeric'}) + '. Always confirm on the funder\'s page.';
+if (META && META.updated) $('checked').textContent = 'Known deadlines, checked ' + fmt(META.updated, {day:'numeric', month:'long'}) + '. Always confirm on the funder\'s page.';
 const counts = LEVELS.map(l => DATA.filter(r => r.level === l.k).length);
 function drawSeg(){ $('seg').innerHTML = `<button type="button" data-k="" aria-pressed="${!st.level}">All<span>${DATA.length}</span></button>` + LEVELS.map((l,i) => `<button type="button" data-k="${l.k}" aria-pressed="${st.level === l.k}">${l.k}<span>${counts[i]}</span></button>`).join(''); }
 
-// Timeline: deadlines grouped by month, scroll sideways.
-(function(){
-  const by = {}; UPCOMING.forEach(d => { const m = d.date.slice(0,7); (by[m] = by[m] || []).push(d); });
-  $('tl').innerHTML = Object.keys(by).map(m => `<div class="mo"><h3>${fmt(m+'-01', {month:'long', year:'numeric'})}</h3><ul>${by[m].map(d => `<li class="${days(d.date) <= 14 ? 'near' : ''}"><a href="${esc(d.url)}" target="_blank" rel="noopener"><b class="num">${fmt(d.date)}</b>${esc(d.label)}</a></li>`).join('')}</ul></div>`).join('') || '<p>No known deadlines right now.</p>';
-})();
+// Current opportunities: the navy panel. Next few deadlines, "See all" opens the rest.
+let allDl = false;
+function renderDl(){
+  const few = window.matchMedia('(max-width:900px)').matches ? 3 : 6;
+  const list = allDl ? UPCOMING : UPCOMING.slice(0, few);
+  $('dl').innerHTML = list.map(d => `<li class="${days(d.date) <= 14 ? 'near' : ''}"><span class="d num">${fmt(d.date)}<small>${new Date(d.date+'T12:00:00').getFullYear()}</small></span><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.label)}</a></li>`).join('') || '<li>No known deadlines right now.</li>';
+  $('seeall').hidden = UPCOMING.length <= few;
+  $('seeall').textContent = allDl ? 'Show fewer' : `See all ${UPCOMING.length} deadlines`;
+}
+$('seeall').addEventListener('click', () => { allDl = !allDl; renderDl(); if (!allDl) $('opps-h').scrollIntoView({block:'nearest'}); });
+window.matchMedia('(max-width:900px)').addEventListener('change', renderDl);
+renderDl();
 
 function match(r){
   if (st.level && r.level !== st.level) return false;
@@ -121,8 +135,8 @@ function match(r){
 const active = () => st.types.size + (st.field?1:0) + (st.aud?1:0) + (st.org?1:0) + (st.culture?1:0);
 const fieldsOf = r => r.fields.includes('All') ? 'All disciplines' : r.fields.join(', ');
 const whenOf = r => r.next ? `<span class="dl num${days(r.next) <= 30 ? ' soon' : ''}">Closes ${fmt(r.next)}</span>` : `<span class="dl">${esc(r.when)}</span>`;
-const row = r => `<button class="row-r" type="button" data-s="${r.slug}"><span class="no num">${String(r.no).padStart(3,'0')}</span><span><span class="nm">${esc(r.name)}</span><span class="ln">${esc(r.desc)}</span></span><span class="ty">${esc(r.types.join(', '))}</span><span class="fi">${esc(fieldsOf(r))}</span>${whenOf(r)}</button>`;
-const thead = `<div class="thead"><span>No.</span><span>Resource</span><span>Type</span><span>Discipline</span><span>When</span></div>`;
+const row = r => `<button class="row-r" type="button" data-s="${r.slug}"><span class="no num">${String(r.no).padStart(3,'0')}</span><span><span class="nm">${esc(r.name)}</span><span class="ln">${esc(r.desc)}</span></span><span class="ty">${esc(r.types.join(', '))}</span>${whenOf(r)}</button>`;
+const thead = `<div class="thead"><span>No.</span><span>Resource</span><span>Type</span><span>When</span></div>`;
 function renderIndex(){
   let rows = DATA.filter(match);
   if (st.sort === 'deadline') rows = rows.slice().sort((a,b) => (a.next || '9999').localeCompare(b.next || '9999') || a.no - b.no);
