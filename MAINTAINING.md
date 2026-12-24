@@ -22,3 +22,6 @@ so changes here go live within minutes without touching Squarespace.
 ## Rules
 - Every resource must serve the cultural and creative sector. General sources only with `general: true` and their culture strand in the description.
 - Never publish personal email addresses; use lab@stpln.se.
+
+## Design history
+- 24 Dec 2026: switched to the index design (built in `preview-2/`). The previous design is kept in `legacy-2026-12/` (open `/legacy-2026-12/`). To roll back, copy `legacy-2026-12/atlas.js` and `atlas.css` over the root files.
