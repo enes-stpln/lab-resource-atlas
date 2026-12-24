@@ -133,3 +133,6 @@
   #lab-atlas .page dl{grid-template-columns:110px minmax(0,1fr)}
 }
 
+#lab-atlas .opps .in{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--ink);background:var(--yellow);border-radius:999px;padding:2px 10px}
+#lab-atlas .opps .in[hidden]{display:none}
+#lab-atlas .opps .dl li.none{display:block;font-size:14px;opacity:.85}

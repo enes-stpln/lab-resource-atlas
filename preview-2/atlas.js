@@ -33,6 +33,7 @@ root.innerHTML = `<div class="wrap">
     <button class="showmore" id="la-more" type="button" hidden></button></div>
     <aside class="opps" aria-labelledby="la-opps-h">
       <h2 id="la-opps-h">Current opportunities.</h2>
+      <p class="in" id="la-opps-in" hidden></p>
       <p class="sub" id="la-checked">Known deadlines. Always check the funder's own page.</p>
       <ul class="dl" id="la-dl"></ul>
       <button class="seeall" id="la-seeall" type="button"></button>
@@ -110,12 +111,21 @@ function drawSeg(){ $('seg').innerHTML = `<button type="button" data-k="" aria-p
 let allDl = false;
 function renderDl(){
   const few = window.matchMedia('(max-width:900px)').matches ? 3 : 6;
-  const list = allDl ? UPCOMING : UPCOMING.slice(0, few);
+  const pool = st.level ? UPCOMING.filter(d => d.level === st.level) : UPCOMING;
+  const list = allDl ? pool : pool.slice(0, few);
+  $('opps-in').textContent = st.level ? 'In ' + st.level : '';
+  $('opps-in').hidden = !st.level;
+  if (!pool.length) {
+    $('dl').innerHTML = `<li class="none">No known deadlines for ${esc(st.level)} right now. Many resources here are open all year, so check the list.</li>`;
+    $('seeall').hidden = false; $('seeall').textContent = 'Show deadlines for all levels'; $('seeall').dataset.all = '1';
+    return;
+  }
+  delete $('seeall').dataset.all;
   $('dl').innerHTML = list.map(d => `<li class="${days(d.date) <= 14 ? 'near' : ''}"><span class="d num">${fmt(d.date)}<small>${new Date(d.date+'T12:00:00').getFullYear()}</small></span><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.label)}</a></li>`).join('') || '<li>No known deadlines right now.</li>';
-  $('seeall').hidden = UPCOMING.length <= few;
-  $('seeall').textContent = allDl ? 'Show fewer' : `See all ${UPCOMING.length} deadlines`;
+  $('seeall').hidden = pool.length <= few;
+  $('seeall').textContent = allDl ? 'Show fewer' : `See all ${pool.length} deadlines`;
 }
-$('seeall').addEventListener('click', () => { allDl = !allDl; renderDl(); if (!allDl) $('opps-h').scrollIntoView({block:'nearest'}); });
+$('seeall').addEventListener('click', () => { if ($('seeall').dataset.all) { st.level = null; resetPage(); drawSeg(); renderIndex(); renderDl(); return; } allDl = !allDl; renderDl(); if (!allDl) $('opps-h').scrollIntoView({block:'nearest'}); });
 window.matchMedia('(max-width:900px)').addEventListener('change', renderDl);
 renderDl();
 
@@ -196,7 +206,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('page')
 $('index').addEventListener('click', e => { const b = e.target.closest('.row-r'); if (b) go(b.dataset.s); });
 
 const resetPage = () => { st.shown = PAGE; };
-$('seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.level = b.dataset.k || null; resetPage(); drawSeg(); renderIndex(); });
+$('seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.level = b.dataset.k || null; allDl = false; resetPage(); drawSeg(); renderIndex(); renderDl(); });
 $('chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; const t = b.dataset.t; st.types.has(t) ? st.types.delete(t) : st.types.add(t); b.setAttribute('aria-pressed', st.types.has(t)); resetPage(); renderIndex(); });
 $('sort').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.sort = b.dataset.s; $('sort').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); resetPage(); renderIndex(); });
 $('fbtn').addEventListener('click', () => { const open = $('panel').hidden; $('panel').hidden = !open; $('fbtn').setAttribute('aria-expanded', open); });
@@ -206,7 +216,7 @@ $('fld').addEventListener('change', e => { st.field = e.target.value; resetPage(
 $('aud').addEventListener('change', e => { st.aud = e.target.value; resetPage(); renderIndex(); });
 $('org').addEventListener('change', e => { st.org = e.target.value; resetPage(); renderIndex(); });
 $('cult').addEventListener('click', () => { st.culture = !st.culture; $('cult').setAttribute('aria-pressed', st.culture); resetPage(); renderIndex(); });
-$('reset').addEventListener('click', () => { Object.assign(st, {level:null, field:'', aud:'', org:'', q:'', culture:false, shown:PAGE}); st.types.clear(); ['org','q','fld','aud'].forEach(k => $(k).value = ''); $('cult').setAttribute('aria-pressed','false'); ROOT.querySelectorAll('#la-chips .chip').forEach(c => c.setAttribute('aria-pressed','false')); drawSeg(); renderIndex(); });
+$('reset').addEventListener('click', () => { Object.assign(st, {level:null, field:'', aud:'', org:'', q:'', culture:false, shown:PAGE}); st.types.clear(); ['org','q','fld','aud'].forEach(k => $(k).value = ''); $('cult').setAttribute('aria-pressed','false'); ROOT.querySelectorAll('#la-chips .chip').forEach(c => c.setAttribute('aria-pressed','false')); drawSeg(); renderIndex(); renderDl(); });
 $('sg-open').addEventListener('click', () => { $('sg').hidden = false; $('sg-open').hidden = true; $('sg-name').focus(); });
 $('sg').addEventListener('submit', e => {
   e.preventDefault();
